@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.5.2](https://github.com/cihelper/action-docker-publish/compare/v1.5.1...v1.5.2) (2026-12-26)
+
+### Bug Fixes
+
+* **deps:** update actions ([03eb5b2](https://github.com/cihelper/action-docker-publish/commit/03eb5b2816c29072bc4ec1d31f71c401f416057a))
+
 ## [1.5.1](https://github.com/cihelper/action-docker-publish/compare/v1.5.0...v1.5.1) (2023-06-11)
 
 
